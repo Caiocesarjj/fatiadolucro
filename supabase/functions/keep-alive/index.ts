@@ -3,9 +3,8 @@ const corsHeaders = {
   "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
 };
 
-// Banco usado pelo app (mesmo do client.ts)
-const TARGET_URL = "https://weqxzfmghlrwrtnhbjue.supabase.co";
-const TARGET_KEY = "sb_publishable_zM14tAsDx7JKyb-MM_uK5Q_KUS-nike";
+const TARGET_URL = Deno.env.get("SUPABASE_URL") || "https://fwmbuzolkaifxzcntlnz.supabase.co";
+const TARGET_KEY = Deno.env.get("SUPABASE_ANON_KEY") || "";
 
 // Tabelas leves consultadas para gerar atividade no banco
 const TABLES = ["profiles", "recipes", "ingredients"];
