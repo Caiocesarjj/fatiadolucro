@@ -26,3 +26,7 @@ verify_jwt = false
 
 [functions.sync-subscription]
 verify_jwt = false
+
+[functions.keep-alive]
+verify_jwt = false
+
